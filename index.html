@@ -1,8 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-
-  <head>
-    <meta charset="UTC-8">
-    <title>EcoTracker</title>
-    
-  </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoTrack | Carbon Footprint Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <h1>🌿 EcoTrack</h1>
+        <p>Small Actions, Greener Future</p>
+    </header>
+    <main class="container">
+        <section class="welcome">
+            <h2>Welcome to EcoTrack 🌍</h2>
+            <p>Calculate your estimated daily carbon footprint and discover ways to reduce your environmental impact.</p>
+        </section>
+        <section class="calculator">
+            <h2>🌱 Carbon Footprint Calculator</h2>
+            <p>Enter your daily activities below.</p>
+            <form id="carbonForm">
+                <div class="input-group">
+                    <label for="distance">🚗 Car Travel Distance (km)</label>
+                    <input type="number" id="distance" placeholder="Example: 10" min="0" step="any" required>
+                </div>
+                <div class="input-group">
+                    <label for="electricity">⚡ Electricity Usage (kWh)</label>
+                    <input type="number" id="electricity" placeholder="Example: 5" min="0" step="any" required>
+                </div>
+                <button type="submit" class="calculate-btn">Calculate Carbon Footprint</button>
+            </form>
+            <p id="errorMessage" class="error" role="alert"></p>
+        </section>
+        <section id="resultSection" class="result hidden" aria-live="polite">
+            <h2>📊 Your Carbon Footprint</h2>
+            <div class="result-box">
+                <p class="result-label">Estimated Daily Carbon Emissions</p>
+                <h3><span id="carbonResult">0.00</span> <small>kg CO₂e</small></h3>
+            </div>
+            <div id="impactBadge" class="impact-badge">Impact Level: LOW</div>
+            <div class="recommendation">
+                <h3>💡 Eco-Friendly Tip</h3>
+                <p id="ecoTip"></p>
+            </div>
+        </section>
+        <section class="information">
+            <h2>🌎 Why Reduce Your Carbon Footprint?</h2>
+            <p>Everyday activities such as driving and using electricity contribute to greenhouse gas emissions.</p>
+            <p>EcoTrack helps users understand their estimated emissions and encourages environmentally friendly habits.</p>
+        </section>
+    </main>
+    <footer>
+        <p>🌿 EcoTrack</p>
+        <p>Carbon Footprint Awareness Project</p>
+        <p class="disclaimer">Educational estimates using illustrative emission factors.</p>
+    </footer>
+</body>
+</html>
