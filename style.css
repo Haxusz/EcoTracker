@@ -386,60 +386,6 @@ footer p {
     }
 }
 
-/* AUTOMATIC DARK MODE */
-@media (prefers-color-scheme: dark) {
-    :root {
-        --background: #0f172a;
-        --text: #e2e8f0;
-        --muted: #94a3b8;
-        --card: #1e293b;
-        --border: #334155;
-        --primary: #86efac;
-    }
-    body {
-        background: linear-gradient(135deg, #0f172a, #14251b);
-    }
-    .welcome,
-    .information {
-        background: #1e293b;
-    }
-    .input-group input {
-        background: #0f172a;
-        color: #f8fafc;
-        border-color: #475569;
-    }
-    .input-group input:focus {
-        background: #16251d;
-    }
-    .result-box {
-        background: #173b28;
-        border-color: #166534;
-    }
-    .result-label,
-    .result-box h3,
-    .recommendation h3 {
-        color: #bbf7d0;
-    }
-    .recommendation {
-        background: #273449;
-    }
-    .recommendation p,
-    .information p {
-        color: #cbd5e1;
-    }
-    .low-impact {
-        background: #14532d;
-        color: #bbf7d0;
-    }
-    .high-impact {
-        background: #451a1a;
-        color: #fecaca;
-    }
-    .error {
-        color: #fca5a5;
-    }
-}
-
 /* ACCESSIBILITY */
 @media (prefers-reduced-motion: reduce) {
     *,
