@@ -417,3 +417,52 @@ footer p {
     outline: 3px solid #facc15;
     outline-offset: 3px;
 }
+/* MANUAL DARK MODE */
+body.dark-mode {
+    --background: #0f172a;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --card: #1e293b;
+    --border: #334155;
+    --primary: #86efac;
+    background: linear-gradient(135deg, #0f172a, #14251b);
+}
+body.dark-mode .welcome,
+body.dark-mode .information {
+    background: #1e293b;
+}
+body.dark-mode .input-group input {
+    background: #0f172a;
+    color: #f8fafc;
+    border-color: #475569;
+}
+body.dark-mode .input-group input:focus {
+    background: #16251d;
+}
+body.dark-mode .result-box {
+    background: #173b28;
+    border-color: #166534;
+}
+body.dark-mode .result-label,
+body.dark-mode .result-box h3,
+body.dark-mode .recommendation h3 {
+    color: #bbf7d0;
+}
+body.dark-mode .recommendation {
+    background: #273449;
+}
+body.dark-mode .recommendation p,
+body.dark-mode .information p {
+    color: #cbd5e1;
+}
+body.dark-mode .low-impact {
+    background: #14532d;
+    color: #bbf7d0;
+}
+body.dark-mode .high-impact {
+    background: #451a1a;
+    color: #fecaca;
+}
+body.dark-mode .error {
+    color: #fca5a5;
+}
