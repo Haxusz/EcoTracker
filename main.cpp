@@ -2,7 +2,8 @@
 #include <iomanip>
 using namespace std;
 
-int main() {
+int main() 
+{
     const double CAR_FACTOR = 0.21;         // kg CO2e per km
     const double ELECTRICITY_FACTOR = 0.50; // kg CO2e per kWh (update with local grid value)
     const double LOW_THRESHOLD = 5.0;       // kg CO2e
@@ -20,14 +21,14 @@ int main() {
     cout << "Enter electricity usage (kWh): ";
     cin >> electricity;
 
-  if (!cin) {
-    cout << "Error: Please enter a valid number!\n";
-    return 1;
-}
-else if (distance < 0 || electricity < 0) {
-    cout << "Error: Value cannot be negative!\n";
-    return 1;
-}
+    if (!cin) {
+        cout << "Error: Please enter a valid number!\n";
+        return 1;
+    }
+    else if (distance < 0 || electricity < 0) {
+        cout << "Error: Value cannot be negative!\n";
+        return 1;
+    }
 
     carbon = (distance * CAR_FACTOR) + (electricity * ELECTRICITY_FACTOR);
 
@@ -38,10 +39,13 @@ else if (distance < 0 || electricity < 0) {
     cout << "------------------------\n";
     cout << "Total: " << carbon << " kg CO2e\n";
 
-    if (carbon <= LOW_THRESHOLD) {
+    if (carbon <= LOW_THRESHOLD) 
+    {
         cout << "Impact Level: LOW\n";
         cout << "Tip: Keep up your eco-friendly habits!\n";
-    } else {
+    } 
+    else 
+    {
         cout << "Impact Level: HIGH\n";
         cout << "Tip: Try public transport and save electricity.\n";
     }
