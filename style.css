@@ -450,3 +450,24 @@ footer p {
         scroll-behavior: auto !important;
     }
 }
+/* THEME TOGGLE BUTTON */
+.theme-toggle {
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: white;
+    color: #166534;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.theme-toggle:hover {
+    background: #dcfce7;
+    transform: translateY(-2px);
+}
+.theme-toggle:focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 3px;
+}
