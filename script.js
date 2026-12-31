@@ -63,3 +63,26 @@ function calculateCarbon() {
     resultSection.classList.remove("hidden");
     resultSection.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
+// DARK AND LIGHT MODE TOGGLE
+const themeToggle = document.getElementById("themeToggle");
+const savedTheme = localStorage.getItem("ecotrackTheme");
+
+function setTheme(theme) {
+    const isDark = theme === "dark";
+    document.body.classList.toggle("dark-mode", isDark);
+    themeToggle.textContent = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+}
+
+// Load saved theme
+setTheme(savedTheme === "dark" ? "dark" : "light");
+
+// Change theme when button is clicked
+themeToggle.addEventListener("click", function() {
+    const newTheme = document.body.classList.contains("dark-mode")
+        ? "light"
+        : "dark";
+
+    setTheme(newTheme);
+    localStorage.setItem("ecotrackTheme", newTheme);
+});
